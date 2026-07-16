@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Russian Spa Aerocity",
+  "description": "Premium brand portal for Russian Spa in Aerocity \u0026 luxury Spa mahipalpur. Book Full Body Massage, Aroma Therapy, Deep Tissue, and Eucalyptus Steam \u0026 Detox Shower slots easily.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
